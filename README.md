@@ -146,7 +146,7 @@ Pass `--apply` to apply the minimal patch directly, or pass explicit signals (`-
 - [x] Minimal, idempotent unified diff generator for instruction and skill files (`CLAUDE.md`, `SKILL.md`, `AGENTS.md`)
 - [x] Automated test suite (`pytest`) and CI (`ruff` + Python 3.11/3.12 matrix)
 - [ ] **v1.0 release on PyPI** (target: within 60 days) with standalone `agent-drift` CLI
-- [ ] **Bilingual documentation (`EN` / `PT-BR`)** to lower the barrier for new contributors
+- [x] **Bilingual documentation (`EN` / `PT-BR`)** to lower the barrier for new contributors
 - [ ] **Behavioral regression harness** (controlled before/after update verification against real agent tasks)
 - [ ] **GitHub Action** to open automated PRs whenever upstream model/prompt updates affect repository skills or instruction files
 - [ ] **Community rule packs** for Claude Code, Codex, Cursor, and Gemini agents
